@@ -2,6 +2,29 @@
 
 I build tools for the Linux desktop I use every day. Most of my projects start with something I want to do on KDE Plasma, from following a conversation in real time to tuning a game before launch.
 
+<h2 align="center">🦁❄️ <a href="https://github.com/iceM0nger/FrostLion-OS">FrostLion OS</a></h2>
+
+<p align="center"><a href="https://github.com/iceM0nger/FrostLion-OS"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/desktop.webp" width="100%" alt="The FrostLion OS desktop: a white lion and a black wolf under the aurora, with a glass taskbar"></a></p>
+
+<p align="center">My own Linux distribution: an Arch-based desktop made of ice and glass, with gaming built in.</p>
+
+<table>
+<tr>
+<td width="33%"><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/start-menu.webp" alt="Start menu in dark glass"></a></td>
+<td width="33%"><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/os-administration.webp" alt="OS Administration, display page"></a></td>
+<td width="33%"><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/terminal.webp" alt="Ghostty terminal on glass"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/files.webp" alt="File manager in dark glass"></a></td>
+<td><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/personalization-light.webp" alt="Personalization page in light mode"></a></td>
+<td><a href="https://github.com/iceM0nger/FrostLion-OS#gallery"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/sign-in.webp" alt="Sign-in screen with a frosted card"></a></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/iceM0nger/FrostLion-OS"><img src="https://raw.githubusercontent.com/iceM0nger/FrostLion-OS/main/screenshots/beta-sign.svg" width="100%" alt="Not released yet. Coming in beta: ISO, packages and source code will be released with the first public beta"></a></p>
+
+<p align="center"><a href="https://github.com/iceM0nger/FrostLion-OS#what-works-today"><strong>Features</strong></a> · <a href="https://github.com/iceM0nger/FrostLion-OS#gallery">Screenshots</a> · <a href="https://github.com/iceM0nger/FrostLion-OS#road-to-beta">Road to beta</a> · <a href="https://github.com/iceM0nger/FrostLion-OS/blob/main/CHANGELOG.md">Changelog</a></p>
+
 <table>
 <tr>
 <td width="42%" align="center">
