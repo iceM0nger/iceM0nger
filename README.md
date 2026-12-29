@@ -29,7 +29,7 @@ I build tools for the Linux desktop I use every day. Most of my projects start w
 
 <p align="center">Watching images in MPV with neural rendering gave me the idea for these ComfyUI nodes. Drag the divider to compare the original with the enhanced image, or view them side by side. Save the enhanced batch without the overlay.</p>
 
-<p align="center"><strong>Experimental alpha</strong> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux#install">Install</a> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/blob/main/examples/DLSS5-NR.json">Example workflow</a> · <a href="https://raw.githubusercontent.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/main/examples/DLSS5-NR.json">Raw JSON</a></p>
+<p align="center"><strong>Alpha · NR working on my RTX 5080</strong> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux#install">Install</a> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/blob/main/examples/DLSS5-NR.json">Example workflow</a> · <a href="https://raw.githubusercontent.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/main/examples/DLSS5-NR.json">Raw JSON</a></p>
 
 <table>
 <tr>
