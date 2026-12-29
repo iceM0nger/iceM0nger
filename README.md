@@ -25,6 +25,12 @@ I build tools for the Linux desktop I use every day. Most of my projects start w
 
 <p align="center"><a href="https://github.com/iceM0nger/FrostLion-OS#what-works-today"><strong>Features</strong></a> · <a href="https://github.com/iceM0nger/FrostLion-OS#gallery">Screenshots</a> · <a href="https://github.com/iceM0nger/FrostLion-OS#road-to-beta">Road to beta</a> · <a href="https://github.com/iceM0nger/FrostLion-OS/blob/main/CHANGELOG.md">Changelog</a></p>
 
+<h2 align="center"><a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux">ComfyUI · DLSS 5 NR for Linux</a></h2>
+
+<p align="center">Watching images in MPV with neural rendering gave me the idea for these ComfyUI nodes. Drag the divider to compare the original with the enhanced image, or view them side by side. Save the enhanced batch without the overlay.</p>
+
+<p align="center"><strong>Experimental alpha</strong> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux#install">Install</a> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/blob/main/examples/DLSS5-NR.json">Example workflow</a> · <a href="https://raw.githubusercontent.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/main/examples/DLSS5-NR.json">Raw JSON</a></p>
+
 <table>
 <tr>
 <td width="42%" align="center">
