@@ -27,6 +27,8 @@ I build tools for the Linux desktop I use every day. Most of my projects start w
 
 <h2 align="center"><a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux">ComfyUI · DLSS 5 NR for Linux</a></h2>
 
+<p align="center"><a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux"><img src="https://raw.githubusercontent.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/main/docs/screenshots/dlss5-nr-taxi.jpg" alt="ComfyUI wipe viewer showing a yellow taxi with the original on the left and DLSS 5 NR on the right" width="900"></a></p>
+
 <p align="center">Watching images in MPV with neural rendering gave me the idea for these ComfyUI nodes. Drag the divider to compare the original with the enhanced image, or view them side by side. Save the enhanced batch without the overlay.</p>
 
 <p align="center"><strong>Alpha · NR working on my RTX 5080</strong> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux#install">Install</a> · <a href="https://github.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/blob/main/examples/DLSS5-NR.json">Example workflow</a> · <a href="https://raw.githubusercontent.com/iceM0nger/ComfyUI-DLSS5-NR-Linux/main/examples/DLSS5-NR.json">Raw JSON</a></p>
